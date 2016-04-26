@@ -3,13 +3,13 @@
 以下のコマンドを実行。  
 
 ```bash
-su -
-umount /vagrant
-yum clean all
-dd if=/dev/zero of=/EMPTY bs=1M
-rm -f /EMPTY
-find /var/log -type -f | while read f; do echo -ne ‘’ > $f; done
-rm ~/.bash_history
+$ su -
+$ umount /vagrant
+$ yum clean all
+$ dd if=/dev/zero of=/EMPTY bs=1M
+$ rm -f /EMPTY
+$ find /var/log -type -f | while read f; do echo -ne ‘’ > $f; done
+$ rm ~/.bash_history
 ```
 
 【参考】  
